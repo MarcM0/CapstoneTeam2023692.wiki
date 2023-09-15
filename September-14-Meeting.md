@@ -22,6 +22,7 @@ Scope:
 # **General Plan**
 - Assistant to aid you in speech (call it Realtime conversation assistant)
 - Reflections are the main use case, but others are possible
+- Secondary mode to practice reflections (Possibly expandable time permitting)
 - Finish Proposal Plan (September 16) (Internal Deadline)
 - Clean Up And Submit Proposal Plan (September 17) (External Soft Deadline)
 - Research APIs for speech to text, text to speech, and LLM

@@ -4,6 +4,10 @@
 - [x] Investigate current state of the art.
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
+- What needs to go into our wiki / where to we host our wiki?
+- Scope of our project?
+- Does this block diagram accurately describe the work to be done?
+<img src="https://github.com/MarcM0/CapstoneTeam2023692/assets/71561980/20dd1a90-7e9d-4151-b3b8-bc70b4c38c4e"  width="915" height="533">
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes

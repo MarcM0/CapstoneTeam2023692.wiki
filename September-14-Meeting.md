@@ -1,11 +1,19 @@
-# **Meeting notes**
+# Scheduled Tasks
+## All
+- [x] Background project research.
+- [x] Investigate current state of the art.
+--------------------------------------------------------------------------------------------------
+# Meeting Topics
 
-Wiki Requirements:
+--------------------------------------------------------------------------------------------------
+# Meeting notes
+
+## Wiki Requirements:
 - Public
 - Meeting notes
 - Plan for next meeting
 
-Scope:
+## Scope:
 - Lots of off the shelf components
 - Ambient conversation listening in, diarization, and give answer depending on mode (reflection, comeback...)
 - In final presentation, play act scenario, need to tell a story
@@ -17,9 +25,7 @@ Scope:
 - End of September, have speech->AI->simulated speech, next meeting have gpt-api
 - Reflections is an excellent case, good story
 
---------------------------------------------------------------------------------------------------
-
-# **General Plan**
+## Discussed General Plan
 - Assistant to aid you in speech (call it Realtime conversation assistant)
 - Reflections are the main use case, but others are possible
 - Secondary mode to practice reflections directly with the app (Possibly expandable time permitting)
@@ -27,7 +33,7 @@ Scope:
 - Clean Up And Submit Proposal Plan (September 17) (External Soft Deadline)
 - Research APIs for speech to text, text to speech, and LLM
 
---------------------------------------------------------------------------------------------------
+
 
 # **Schedule**
 

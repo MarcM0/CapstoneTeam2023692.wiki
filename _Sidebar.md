@@ -1,5 +1,7 @@
 # Wiki Contents
 <details><summary> Research Notes </summary>
+
+* [Speech To Text Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Speech-To-Text-Research-Notes)
 </details>
 
 <details><summary> Bi-Weekly Core Meetings </summary>

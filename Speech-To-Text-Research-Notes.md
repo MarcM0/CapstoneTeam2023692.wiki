@@ -1,0 +1,6 @@
+- https://www.geeksforgeeks.org/python-convert-speech-to-text-and-text-to-speech/ led me to a basic understanding of how to do speech to text in python
+- The speech_recognition library groups many different apis toghether, both online or offline
+- I have only tested offline ones since the one built in to google voice assistant is offline, and all the online ones require credit card information which would mean I would have to input this info into many websites and keep track of billing if I wanted to test all of them.
+- I ran a test where an mp3 file was turned into text 10 times using each protocol. The average request time (in seconds), and the output of the transcriptions can be found at https://github.com/MarcM0/CapstoneTeam2023692/blob/main/Audio%20API%20test/stats.txt
+- There is also the option to use the built in speech to text https://www.geeksforgeeks.org/speech-to-text-application-in-android-with-kotlin/
+- This works well since setup is rather easy, and the transcription happens extremely quickly, but since it only accepts live microphone input, it may become a problem later on in the speech diarization phase (this also makes it hard to measure the response time in a fair way like I did with the other APIs).

@@ -3,6 +3,7 @@
 
 * [Speech To Text Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Speech-To-Text-Research-Notes)
 * [Open AI API Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Open-AI-API-Investigation)
+* [Text To Speech Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Text-to-Speech-Research-Notes)
 </details>
 
 <details><summary> Bi-Weekly Core Meetings </summary>

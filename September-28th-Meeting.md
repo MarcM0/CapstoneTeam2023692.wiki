@@ -1,30 +1,45 @@
 # Scheduled Tasks
 ### All
-- [ ] Research
-- [ ] Clean up and add to each others sections
+- [x] Research
+- [x] Clean up and add to each others sections
 
 ### Marc
-- [ ] Proposal (September 16/17)
-  - [ ] Project Requirements
-  - [ ] Conclusion
-- [ ] Implementation (September 28)
-  - [ ] Speech To Text API Research
+- [x] Proposal (September 16/17)
+  - [x] Project Requirements
+  - [x] Conclusion
+- [x] Implementation (September 28)
+  - [x] Speech To Text API Research
 
 ### Stefan
-- [ ] Proposal (September 16/17)
-  - [ ] State of Art
-  - [ ] Project Management Plan
-- [ ] Implementation (September 28)
-  - [ ] LLM API Research
+- [x] Proposal (September 16/17)
+  - [x] State of Art
+  - [x] Project Management Plan
+- [x] Implementation (September 28)
+  - [x] LLM API Research
 
 ### James
-- [ ] Proposal (September 16/17)
-  - [ ] Problem Statement 
-  - [ ] Scope
-- [ ] Implementation (September 28)
-  - [ ] Text to Speech API Research
+- [x] Proposal (September 16/17)
+  - [x] Problem Statement 
+  - [x] Scope
+- [x] Implementation (September 28)
+  - [x] Text to Speech API Research
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
+
+Research Notes:
+* [Speech To Text Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Speech-To-Text-Research-Notes)
+* [Open AI API Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Open-AI-API-Investigation)
+> * One interesting thing is "streaming mode" -> API returns text as soon as text is generated instead of waiting for the whole prompt. 
+> * OpenAI always takes atleast one second.
+* [Text To Speech Research Notes](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Text-to-Speech-Research-Notes)
+
+Demo of google cloud pipeline:
+* Complete speech to text, LLM generation and text to audio output.
+* Entire pipeline using one API.
+* Google PaLM2 model isn't as good as GPT-3.5. For example, inputting "hello" with default settings generates a hello world C++ program. 
+
+Initial investigation for android development.
+
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes

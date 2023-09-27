@@ -4,8 +4,8 @@
 - [ ] Connect all pipeline components
 - [ ] Create "Hello World" phone application
 - [ ] Prepare for meeting 1 (October 2nd)
- - [ ] Construct Meeting 1 Slide Deck
- - [ ] Practice for presentation
+  - [ ] Prepare slides
+  - [ ] Practice for presentation
 
 ### Marc
 - [ ] Get speech-to-text APIs working in a Kotlin application. (October 7th)

@@ -38,7 +38,7 @@ Demo of google cloud pipeline:
 * Entire pipeline using one API.
 * Google PaLM2 model isn't as good as GPT-3.5. For example, inputting "hello" with default settings generates a hello world C++ program. 
 
-Initial investigation for android development.
+Marc began initial investigation for android development. The entire team will continue learning Kotlin (the language android apps are programmed in) for the next meeting.
 
 
 --------------------------------------------------------------------------------------------------

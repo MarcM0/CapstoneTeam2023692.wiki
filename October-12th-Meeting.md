@@ -1,7 +1,11 @@
 # Scheduled Tasks
 ### All
 - [ ] Research Kotlin (October 6th)
-- [ ] Construct Meeting 1 Slide Deck (October 2nd)
+- [ ] Connect all pipeline components
+- [ ] Create "Hello World" phone application
+- [ ] Prepare for meeting 1 (October 2nd)
+ - [ ] Construct Meeting 1 Slide Deck
+ - [ ] Practice for presentation
 
 ### Marc
 - [ ] Get speech-to-text APIs working in a Kotlin application. (October 7th)

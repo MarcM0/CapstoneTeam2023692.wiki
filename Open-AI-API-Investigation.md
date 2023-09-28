@@ -46,7 +46,7 @@ For a full list of request parameters, see [this.](https://platform.openai.com/d
 
 ### On Speed
 
-The response time of the API is heavily dependant of the complexity of the prompt and the current traffic. The simple hello message in the example code took about 1.4s to execute on my PC. Sources say that there is about a second overhead to receive the first byte from OpenAI and after that, GPT-3.4 will produce 11.8 tokens per second.
+The response time of the API is heavily dependant of the complexity of the prompt and the current traffic. The simple hello message in the example code took about 1.4s to execute on my PC. Sources say that there is about a second overhead to receive the first byte from OpenAI and after that, GPT-3.5 will produce 11.8 tokens per second.
 
 The API is also [rate limited](https://platform.openai.com/docs/guides/rate-limits/what-are-the-rate-limits-for-our-api), however for our purposes it is unlikely we will ever hit this limit.
 

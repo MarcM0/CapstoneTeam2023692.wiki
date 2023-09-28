@@ -43,3 +43,11 @@ Marc began initial investigation for android development. The entire team will c
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- By doing reflections, we've expanded into a component of all talk therapy
+- Need to focus on story since we are already good at technical aspects
+- In future meetings, decide who says what in advance
+- Speech diarization research will come later
+- Need more research for text to speech inflections
+- Decide if "end of input" determination is a problem
+- "What" we do is more important than reports
+- Need to figure out meeting 1 details

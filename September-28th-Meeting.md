@@ -51,3 +51,4 @@ Marc began initial investigation for android development. The entire team will c
 - Decide if "end of input" determination is a problem
 - "What" we do is more important than reports
 - Need to figure out meeting 1 details
+- Rose recommends reading [this article](https://www.aboutamazon.com/news/devices/amazon-alexa-generative-ai)

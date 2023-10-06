@@ -19,4 +19,5 @@
 <details><summary> Other Meeting Notes </summary> 
 
 * [Meeting with Dr. Graovac September 18, 2023](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Meeting-with-Dr.-Graovac-September-18,-2023)
+* [Meeting 1 Feedback Oct 6, 2023](https://github.com/MarcM0/CapstoneTeam2023692/wiki/Meeting-1-Feedback-Oct-6,-2023)
 </details>

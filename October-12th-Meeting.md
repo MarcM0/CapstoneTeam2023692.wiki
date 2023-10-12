@@ -20,3 +20,7 @@
 - Demo Kotlin application
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- Be ready for users to do unexpected things
+- Diarization might need to separate overlapping speech
+- Having headphones in might look like ignoring collocuter
+

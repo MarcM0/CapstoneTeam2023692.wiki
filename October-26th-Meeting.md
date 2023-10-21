@@ -9,10 +9,11 @@
 
 ### Stefan and James
 - [ ] Research speech diarization off the self implementations (October 19th)
-- [ ] Update Kotlin code to support streaming from Open AI's requests to text-to-speech output (October 26th)
+- (Postponed since reflections usually 1 setentence) Update Kotlin code to support streaming from Open AI's requests to text-to-speech output (October 26th)
+
 
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
-
+- Grading for meeting 1
 --------------------------------------------------------------------------------------------------
 # Meeting notes

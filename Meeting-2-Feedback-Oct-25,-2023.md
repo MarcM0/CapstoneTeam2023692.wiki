@@ -1,0 +1,5 @@
+- [Slide deck](https://docs.google.com/presentation/d/1qLi8r-2WQLs3GJr15kqDrTXYICAx0qNaoghyq_TBk-w/edit?usp=sharing)
+- Presentation was the prefect length (5:31 + time for questions and demo)
+- Reviewed current progress and presented Meeting 3 deliverables.
+- Our face cam video cut off parts of the slide -> try and keep the right part of slides empty for the future. 
+- Project proceeding as planned. 

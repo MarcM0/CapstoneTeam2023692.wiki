@@ -1,5 +1,4 @@
 # Scheduled Tasks
-# Scheduled Tasks
 ### Stefan and James
 - [ ] Speech Diarization (November 9th)
 

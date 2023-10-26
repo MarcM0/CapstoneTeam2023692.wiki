@@ -18,9 +18,9 @@
 - Progress and roadblocks
 --------------------------------------------------------------------------------------------------
 # Meeting notes
-	- There should be a way to callibrate google diarization to stay consistent with labels.
-	- We can assume constraints on the conversation format so chatGPT can figure who's who out from context
-	- Need better name than user and collocuter
-	- Send APK (Done)
-	- Test quality by pouring your heart out to the app. 
-        - Zoom Meeting next week
+- There should be a way to callibrate google diarization to stay consistent with labels.
+- We can assume constraints on the conversation format so chatGPT can figure who's who out from context
+- Need better name than user and collocuter
+- Send APK (Done)
+- Test quality by pouring your heart out to the app. 
+- Zoom Meeting next week

@@ -12,8 +12,8 @@
 * [September 14th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/September-14th-Meeting)
 * [September 28th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/September-28th-Meeting) 
 * [October 12th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/October-12th-Meeting) 
-* [October 26th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/October-26th-Meeting) <--
-* [November 9th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/November-9th-Meeting)
+* [October 26th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/October-26th-Meeting) 
+* [November 9th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/November-9th-Meeting) <--
 * [November 23rd](https://github.com/MarcM0/CapstoneTeam2023692/wiki/November-23rd-Meeting)
 </details>
 

@@ -8,7 +8,6 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
-- Grading for meeting 1
 - Will we have meetings during exam season/Christmas break?
 - Will next meeting be virtual since admin meeting?
 

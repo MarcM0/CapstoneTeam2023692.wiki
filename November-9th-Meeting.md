@@ -1,9 +1,9 @@
 # Scheduled Tasks
 ### Stefan and James
-- [ ] Speech Diarization (November 9th)
+- [X] Speech Diarization (November 9th)
 
 ### Marc and Stefan
-- [ ] Practice Mode Initial Skeleton (November 9th)
+- [X] Practice Mode Initial Skeleton (November 9th)
 
 
 --------------------------------------------------------------------------------------------------

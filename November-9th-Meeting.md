@@ -17,3 +17,7 @@
 # Meeting notes
 - Azure might have discount but has other problems
 - May need constraints on convo
+- Do as play
+- Next meeting is last meeting
+- Let know availability for next semester ASAP
+- Next meeting is virtual

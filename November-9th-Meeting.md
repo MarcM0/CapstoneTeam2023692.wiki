@@ -15,3 +15,5 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- Azure might have discount but has other problems
+- May need constraints on convo

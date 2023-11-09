@@ -8,7 +8,7 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
-- Discuss app progress but leave demonstration for next meeting.
+- Discuss app progress.
 - Discuss Microsoft azure's pricing and decision to continue with google cloud for speech to text and diarization 
 - Will we have meetings during exam season/Christmas break?
 - Will next meeting be virtual since admin meeting?

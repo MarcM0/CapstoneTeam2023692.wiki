@@ -16,6 +16,11 @@
 * [November 9th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/November-9th-Meeting) 
 * [November 23rd](https://github.com/MarcM0/CapstoneTeam2023692/wiki/November-23rd-Meeting)
 * [January 15th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/January-15th-Meeting) <--
+* [January 29th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/January-29th-Meeting) 
+* [February 12th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/February-12th-Meeting) 
+* [February 26th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/February-26th-Meeting) 
+* [March 11th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/March-11-Meeting) 
+* [March 25th](https://github.com/MarcM0/CapstoneTeam2023692/wiki/March-25-Meeting) 
 </details>
 
 <details><summary> Other Meeting Notes </summary> 

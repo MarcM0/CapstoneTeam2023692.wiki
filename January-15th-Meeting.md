@@ -3,10 +3,10 @@
 - [x] Tuning LLM prompts / parameters to increase variability.
 
 ### Stefan
-- [x] Add automatic stopping to RTA mode.
+- [x] Add automatic stopping to Real Time Assistant mode.
 
 ### James
-- [ ] Add skeleton code for testing framework to RTA mode.
+- [ ] Add skeleton code for testing framework to Real Time Assistant mode.
 
 
 --------------------------------------------------------------------------------------------------

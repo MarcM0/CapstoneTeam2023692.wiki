@@ -18,3 +18,5 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- Need to think about when to stop
+- Send email about grading

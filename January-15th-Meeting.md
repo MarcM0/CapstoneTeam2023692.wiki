@@ -6,7 +6,7 @@
 - [x] Add automatic stopping to Real Time Assistant mode.
 
 ### James
-- [ ] Add skeleton code for testing framework to Real Time Assistant mode.
+- [x] Add skeleton code for testing framework to Real Time Assistant mode.
 
 
 --------------------------------------------------------------------------------------------------

@@ -1,7 +1,7 @@
 # Scheduled Tasks
 ### All
 - [x] Meeting 4 Prep
-- [x] Scripting and recording test cases (10 audio files that follow the testing specifications).
+- [x] Scripting and recording test cases for real time assistant mode (10 audio files that follow the testing specifications).
 
 --------------------------------------------------------------------------------------------------
 # Meeting Topics

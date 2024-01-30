@@ -10,3 +10,5 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- Make short test (2 short utterances instead of 30 sec)
+- Say title of what you will talk about before you say it

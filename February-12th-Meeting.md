@@ -1,7 +1,7 @@
 # Scheduled Tasks
 ### All
-- [ ] Meeting 5 Prep
-- [ ] Scripting and recording test cases for practice mode.
+- [X] Meeting 5 Prep
+- [X] Scripting and recording test cases for practice mode.
  
 --------------------------------------------------------------------------------------------------
 # Meeting Topics

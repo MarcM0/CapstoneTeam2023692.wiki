@@ -6,8 +6,9 @@
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
 
-
+- Practice mode test results
+- Cancel next meeting
+- Final presentation/finalization
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
-- Cancel next meeting

@@ -7,7 +7,7 @@
 # Meeting Topics
 
 - Cancel next meeting
-- Practice mode test results
+- Practice mode test results https://github.com/MarcM0/CapstoneTeam2023692/wiki/Test-Results-Docs
 - Final presentation/finalization
 
 --------------------------------------------------------------------------------------------------

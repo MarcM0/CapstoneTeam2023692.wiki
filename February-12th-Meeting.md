@@ -12,3 +12,6 @@
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
+- Have live demo for design fair
+- Tell a good story
+- Be self consistent

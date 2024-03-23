@@ -1,8 +1,8 @@
 # Scheduled Tasks
 ### All
-- Presentation
-- Made sure data deleted for privacy
-- Fixed openAI deleted key bug
+- [X] Presentation
+- [X] Made sure data deleted for privacy
+- [X] Fixed openAI deleted key bug
 --------------------------------------------------------------------------------------------------
 # Meeting Topics
 - Final meeting

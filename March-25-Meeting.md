@@ -8,6 +8,7 @@
 - Final meeting
 - Grading for presentation
 - Tips for Design Fair and Final Report
+- What day our group is up for design fair
 
 --------------------------------------------------------------------------------------------------
 # Meeting notes
